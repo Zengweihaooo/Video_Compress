@@ -1,0 +1,21 @@
+# 视频压缩工具依赖
+# Python 3.7+ required
+
+# 没有额外的Python包依赖，使用标准库
+# 但需要系统安装以下工具：
+
+# FFmpeg (必需)
+# - Windows: 下载 https://ffmpeg.org/download.html
+# - 或使用 chocolatey: choco install ffmpeg
+# - 或使用 scoop: scoop install ffmpeg
+
+# NVIDIA GPU 驱动 (必需，用于NVENC)
+# - 下载最新的 NVIDIA 驱动程序
+# - 确保支持 NVENC 编码器
+
+# Python包依赖
+psutil>=5.9.0  # 系统监控和进程控制（必需）
+
+# 可选的Python包用于增强功能
+tqdm>=4.64.0  # 进度条显示（可选）
+pynvml>=11.4.1  # NVIDIA GPU监控（可选，推荐安装）
